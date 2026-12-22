@@ -2,6 +2,7 @@
 help:
 	@echo 'make start/run | stop | status | inbox/watch ROLE=backend|frontend'
 start run:
+	@npm run build
 	@sh atom-service.sh start
 stop status:
 	@sh atom-service.sh $@
